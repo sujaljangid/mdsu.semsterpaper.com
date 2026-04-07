@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MDSU Exam Papers | B.Com Semester Portal</title>
+    <meta name="description" content="Download MDSU University Semester Exam Papers for free. B.Com Part 1 & 2 Previous Year Papers.">
+    <meta name="keywords" content="MDSU, Exam Papers, B.Com Semester 1, B.Com Semester 2, Rajasthan University, Previous Year Papers">
+    
+    <style>
+        :root { --accent: #4a90e2; --bg: #f8fafc; }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--bg); display: flex; flex-direction: column; align-items: center; padding: 20px; }
+        
+        /* Floating Animation */
+        @keyframes antiGravity {
+            0%, 100% { transform: translateY(0); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+            50% { transform: translateY(-15px); box-shadow: 0 25px 35px rgba(0,0,0,0.15); }
+        }
+
+        .main-card {
+            background: white; padding: 30px; border-radius: 20px;
+            width: 100%; max-width: 700px; text-align: center;
+            animation: antiGravity 5s ease-in-out infinite;
+            margin-bottom: 40px; border: 1px solid #eee;
+        }
+
+        .btn { background: var(--accent); color: white; border: none; padding: 12px 25px; border-radius: 10px; cursor: pointer; font-weight: bold; width: 80%; }
+        iframe { width: 100%; border: none; border-radius: 15px; background: #fff; margin-top: 15px; }
+        .hidden { display: none !important; }
+    </style>
+</head>
+<body>
+
+    <div class="main-card">
+        <h1 style="color:var(--accent);">🎓 MDSU Exam Portal</h1>
+        <p>B.Com Semester I & II के पेपर्स यहाँ उपलब्ध हैं।</p>
+        
+        <div id="loginSection">
+            <input type="password" id="pin" placeholder="Enter Admin PIN (341503)" style="width:75%; padding:10px; margin-bottom:10px; border-radius:8px; border:1px solid #ddd;">
+            <br>
+            <button class="btn" onclick="verify()">Unlock Upload Form</button>
+        </div>
+
+        <div id="uploadForm" class="hidden">
+            <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSec_N_5DS1sS8gVuu8aI4syve2jHBHuAikPb3jTs_bzHPV7Mw/viewform?embedded=true" height="600"></iframe>
+        </div>
+    </div>
+
+    <div class="main-card" style="animation-delay: 2s;">
+        <h2>📂 Public Archive</h2>
+        <iframe src="https://drive.google.com/embeddedfolderview?id=1XuywVt0TnPIkAZBC2-twerlItsMY68E9#list" height="500"></iframe>
+    </div>
+
+    <script>
+        function verify() {
+            if(document.getElementById('pin').value === "341503") {
+                document.getElementById('loginSection').style.display = "none";
+                document.getElementById('uploadForm').classList.remove('hidden');
+            } else { alert("Wrong PIN!"); }
+        }
+    </script>
+</body>
+</html>
